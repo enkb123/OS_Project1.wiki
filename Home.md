@@ -7,5 +7,7 @@ These processes arrive at random times and have random service times. The random
 
 The five processing methods include FIFO, SJF, SRT, RR, and ML. More information about these methods can be found [here](https://github.com/enkb123/OS_Project1/wiki/Explaination-of-scheduling-methodology)
 
-For more information about the simulator go 
+The simulator takes into account the runtime of the processes, and their memory and places them into the processors accordingly, based on the memory and speeds of the processors. For more information about the simulator go [here](https://github.com/enkb123/OS_Project1/wiki/Explaination-of-simulator)
+
+The results will reveal how speed and memory variations of the four processors affect how the processes are distributed and how many context switches occur based on these changes. To view and understand the results go 
 
