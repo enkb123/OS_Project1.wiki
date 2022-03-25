@@ -1,5 +1,6 @@
 Welcome to the OS_Project1 wiki!
 By Eshen Brinkert
 
-//summary
-//links to other pages
+This similator allows the user to use one of five different processing methods to run a series of fifty processes. These processes are loaded onto four processors in four different possible scenarios. 
+These processes arrive at random times and have random service times. The randomness of the processes is accomplished with a mersenne twister random number generator, and by seeding the same number each time it can be assured that the fifty processes are the same throughout each scenario run. 
+The five processing methods include FIFO, SJF, SRT, RR, and ML. More information about these methods can be found 
