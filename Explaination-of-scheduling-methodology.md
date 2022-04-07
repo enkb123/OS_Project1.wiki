@@ -1,4 +1,4 @@
-//provides detailed explaination of each scheduling method used
+Read below for a detailed explaination of each type of scheduling used in this project. These scheduling methods can be selected from the menu of the code. 
 
 FIFO:
 The FIFO scheduling method, or first-in, first-out scheduling method is one in which processes that arrive earlier have a higher priority. This method is non-preemptive and if processes arrive at the same time, they are randomly chosen to go on the processor. This is the case in this code, therefore the process selection is random. 
