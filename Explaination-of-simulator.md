@@ -10,6 +10,18 @@ For the first scenario, the processes were loaded into the processor queue based
 
 For the second scenario, the processes were loaded into the processor queue based primarily on whether the process fit into the memory space of the processor. However, the number of cycles already on the processor was not considered. 
 
-For the third scenario, the processes were loaded into the processor queue based on processor speed. This was determined by dividing the total number of cycles that the processor had in it already by the processor speed, to ensure that the processes were evenly distributed between the processors of different speeds. More processes were places on the processors with fasted cycles per second speeds, because hey would be processes faster.
+For the third scenario, the processes were loaded into the processor queue based on processor speed. This was determined by dividing the total number of cycles that the processor had in it already by the processor speed, to ensure that the processes were evenly distributed between the processors of different speeds. More processes were places on the processors with fasted cycles per second speeds, because they would be processes faster.
 
 For the fourth scenario, the processes were loaded into the processor queue based on their arrival times. This was done by creating a priority queue of arrival times and iterating through the priority queue and distributing the processes into the four processors. This ensures that the processes were put onto the processors in a correct order for their arrival times. 
+
+
+SJF:
+
+
+SRT:
+
+
+RR:
+
+
+MP:
