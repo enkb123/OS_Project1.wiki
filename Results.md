@@ -1,7 +1,7 @@
 The following results occurred with a seed value of 13:
 # Process statistics:
-* Average Service Time: 1002219798 cycles
-* Average Arrival Time: 1002219798 cycles
+* Average Service Time: 964,548,016 cycles
+* Average Arrival Time: 1,002,219,798 cycles
 * Average Memory: 3GB
 
 # Scheduling statistics:
@@ -46,35 +46,34 @@ The following results occurred with a seed value of 13:
 ## SRT:
 
 ### System Turnaround Time:
-* Scenario 1:
-* Scenario 2:
-* Scenario 3:
+* Scenario 1: 3,483,537,443 cycles
+* Scenario 2: 20,202,203,972 cycles
+* Scenario 3: 5,163,265,729 cycles
 * Scenario 4:
 
 
 ### Average Process Turnaround Time:
-* Scenario 1:
-* Scenario 2:
-* Scenario 3:
+* Scenario 1: 1,848,313,319 cycles
+* Scenario 2: 4,712,573,509 cycles
+* Scenario 3: 1,960,182,617 cycles
 * Scenario 4:
-* System:
 
 ### Average Process Wait Time:
-* Scenario 1:
-* Scenario 2:
-* Scenario 3:
+* Scenario 1: 883,765,303 cycles
+* Scenario 2: 3,748,025,493 cycles
+* Scenario 3: 995,634,601 cycles
 * Scenario 4:
 
 ### Number of context switches:
-* Scenario 1:
-* Scenario 2:
-* Scenario 3:
+* Scenario 1: 50 
+* Scenario 2: 50
+* Scenario 3: 50
 * Scenario 4:
 
 ### Order of processes:
-* Scenario 1:
-* Scenario 2:
-* Scenario 3:
+* Scenario 1: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32,   0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
+* Scenario 2: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32, 0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
+* Scenario 3: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32, 0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
 * Scenario 4:
 
 ### Discussion of results: 
