@@ -1,6 +1,8 @@
 To create the simulator, four different queues were created for each processor. The processes were loaded into the processors based on the criteria of the scenarios and the scheduling method selected. The processes and processors were created using objects. The processor objects have the attributes of speed and memory. The process objects have the attributes: service time, arrival time, memory, total time, the priority of the process for the ML algorithm, the rank of the process based on the SJF sorting algorithm, the remaining time a process has (rt) for when it has been kicked off a processor, start time, end time, and a boolean(done) which flags whether the process has finished or not. 
 
-To select which scenario to run and which scheduling algorithms to use, two variables took in which algorithm and which scenario was selected by the user. The program then had a switch statement that sent the user to the chosen scenario, and within each case of the switch, another switch with each of the five scheduling algorithms ran the selected sorting algorithm for the scenario. 
+To select which scenario to run and which scheduling algorithms to use, two variables took in which algorithm and which scenario was selected by the user. The program then had a switch statement that sent the user to the chosen scenario, and within each case of the switch, another switch with each of the five scheduling algorithms ran the selected sorting algorithm for the scenario. To calculate the total system turnaround time the number of total cycles on each processor after all the processes had been loaded was calculated and the processor with the most cycles from all the run processes was used to determine how long the system had run.   
+
+ 
 
 
 ## FIFO:
@@ -11,8 +13,7 @@ For the second scenario, the processes were loaded into the processor queue base
 
 For the third scenario, the processes were loaded into the processor queue based on processor speed. This was determined by dividing the total number of cycles that the processor had in it already by the processor speed, to ensure that the processes were evenly distributed between the processors of different speeds. More processes were places on the processors with fasted cycles per second speeds, because they would be processes faster.
 
-For the fourth scenario, the processes were loaded into the processor queue based on their arrival times. This was done by creating a priority queue of arrival times and iterating through the priority queue and distributing the processes into the four processors. This ensures that the processes were put onto the processors in a correct order for their arrival times. 
-
+For the fourth scenario, the processes were loaded into the processor queue based on their arrival times. This was done by creating a priority queue of arrival times and iterating through the priority queue and distributing the processes into the four processors. This ensures that the processes were put onto the processors in a correct order for their arrival times.
 
 ## SJF:
 
