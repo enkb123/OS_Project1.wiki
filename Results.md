@@ -54,7 +54,7 @@ Discussion: The FIFO used in this program was chronological, thus in the scenari
 * Scenario 3: 5,163,265,729 cycles
 * Scenario 4:
 
-Discussion: For the first three scenarios, SRT behaves like S
+Discussion: For the first three scenarios, SRT behaves like SJF, and similar to FIFO, because arrival times are not considered. Thus, it is reasonable that the scenario where the processes are limited by processor memory size is where the longest turnaround time would occur. 
 
 
 ### Average Process Turnaround Time:
@@ -75,11 +75,15 @@ Discussion: For the first three scenarios, SRT behaves like S
 * Scenario 3: 50
 * Scenario 4:
 
+Discussion: Because the SRT behaves similarly to SJF when arrival times are not considered, it is not preemptive and therefore the number of context switches is regulated to the number of processes in the system. 
+
 ### Order of processes:
 * Scenario 1: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32,   0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
 * Scenario 2: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32, 0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
 * Scenario 3: 10, 28, 38, 3, 9, 17, 22, 37, 36, 13, 27, 49, 7, 24, 43, 42, 46, 29, 21, 41, 40, 6, 44, 23, 35, 31, 2, 26, 16, 8, 18, 30, 32, 0, 14, 45, 15, 11, 5, 19, 4, 25, 34, 1, 39, 47, 12, 48, 33, 20
 * Scenario 4:
 
-### Discussion of results: 
+Discussion: When arrival times are not considered SRT finishes in the order in which the shortest times occur, hence the same order of processes in all the scenarios where arrival times are not considered. 
+
+
 
