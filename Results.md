@@ -85,5 +85,11 @@ Discussion: Because the SRT behaves similarly to SJF when arrival times are not 
 
 Discussion: When arrival times are not considered SRT finishes in the order in which the shortest times occur, hence the same order of processes in all the scenarios where arrival times are not considered. 
 
+## Comparisons:
 
+
+![Comparison of Average Process Turnaround time](https://user-images.githubusercontent.com/60800120/163283929-33cb7f46-30f3-4043-91fe-9dbed913cf56.png)
+
+
+![Comparison of Average Process Wait Time](https://user-images.githubusercontent.com/60800120/163284346-c4663d7f-1b7a-43a8-9812-2f246ab54def.png)
 
