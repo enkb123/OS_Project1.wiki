@@ -42,7 +42,7 @@ Discussion: Because FIFO is nonpreemptive, the number of context switches is lim
 * Scenario 3: 0-49 chronological
 * Scenario 4: 12, 6, 25, 48, 44, 29, 45, 16, 41, 21, 26, 17, 31, 18, 34, 40, 20, 46, 1, 42, 22, 10, 32, 35, 7, 39, 43, 0, 14, 19, 15, 37, 38, 9, 3, 13, 30, 27, 47, 36, 2, 28, 49, 23, 33, 5, 11, 8, 4, 24
 
-Discussion: The FIFO use in this program was chronological, thus in the scenarios where arrival time did not come into play, the processes that went in first were the first to come out. Because this simulator is process driven and not driven by an outside timer, it is difficult to calculate if, for example, process 2 completed before process 1 because it had a shorter runtime and was on a different processor. When arrival time is considered the processes finish in the order of their arrival times. 
+Discussion: The FIFO used in this program was chronological, thus in the scenarios where arrival time did not come into play, the processes that went in first were the first to come out. Because this simulator is process driven and not driven by an outside timer, it is difficult to calculate if, for example, process 2 completed before process 1 because it had a shorter runtime and was on a different processor. When arrival time is considered the processes finish in the order of their arrival times. 
 
 
 
@@ -53,6 +53,8 @@ Discussion: The FIFO use in this program was chronological, thus in the scenario
 * Scenario 2: 20,202,203,972 cycles
 * Scenario 3: 5,163,265,729 cycles
 * Scenario 4:
+
+Discussion: For the first three scenarios, SRT behaves like S
 
 
 ### Average Process Turnaround Time:
