@@ -87,12 +87,17 @@ Discussion: When arrival times are not considered SRT finishes in the order in w
 
 ## Comparisons:
 
+### System Turnaround Time
+![Comparison of System Turnaround Time](https://user-images.githubusercontent.com/60800120/163285487-279b42ef-0673-4566-ae75-d0774d86b33f.png)
 
+This graph shows the difference in system turnaround time for FIFO and SRT in each scenario. While the differences appear miniscule, the magnitude of cycles in the system means that there is a significant difference in system cycles for each scheduling method. 
+
+### Process Turnaround Time
 ![Comparison of Average Process Turnaround time](https://user-images.githubusercontent.com/60800120/163283929-33cb7f46-30f3-4043-91fe-9dbed913cf56.png)
 
-This graph shows the difference between average process turnaround times for each of the four scenarios and for the two selected scheduling methods. The graph clearly shows that SRT has less of an average turnaround time, in cycles, than the FIFO sceduling method. This graph also displays the differences in turnaround times for each scheduling method in different scenarios. Note that although the 3rd scenario has more cycles than the 1st scenario, if the graph were to be done in cycles per second, the 3rd scenario would take less time because certain processors are faster. 
-
+This graph shows the difference between average process turnaround times for each of the four scenarios and for the two selected scheduling methods. The graph clearly shows that SRT has less of an average turnaround time, in cycles, than the FIFO sceduling method. This graph also displays the differences in turnaround times for each scheduling method in different scenarios. Note that although the 3rd scenario has more cycles than the 1st scenario, if the graph were to be done in cycles per second, the 3rd scenario would take less time because certain processors are faster.  
+### Process Wait Time
 ![Comparison of Average Process Wait Time](https://user-images.githubusercontent.com/60800120/163284346-c4663d7f-1b7a-43a8-9812-2f246ab54def.png)
 
-This graph shows the difference between average wait times for each of the four scenarios and for the two selected scheduling methods. SRT has lower wait times than FIFO, which is to be expected since, in the first three scenarios it is essentially the non-preemptive SJF, which will always incur the smallest wait times when arrival times are not taken into consideration. 
+This graph shows the difference between average wait times for each of the four scenarios and for the two selected scheduling methods. SRT has lower wait times than FIFO, which is to be expected since, in the first three scenarios it is essentially the non-preemptive SJF, which will always incur the smallest wait times when arrival times are not taken into consideration. Although the difference between the average wait times of FIFO and SJF appears small, consider the magnitude of cycles on the vertical axis. It is interesting that the wait time of scenario four is less than the wait time for scenario two, however this could be explained by the fact that processes in scenario two have to wait longer for a processor that fulfills their memory requirements, whereas in scenario four, the processes arrive at different times.
 
