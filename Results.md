@@ -13,6 +13,8 @@ The following results occurred with a seed value of 13:
 * Scenario 3: 4,857,204,735 cycles
 * Scenario 4: 12,901,683,121 cycles
 
+Discussion: Unsurprisingly, there is a higher total turnaround in scenario 2, where the processes were limited to certain processors based upon memory constraints. It is also to be expected that scenario four, where the arrival time of the processes comes into play, that the total turnaround time would be greater than the two cases where the processes were not restricted by memory nor arrival time. It is significant that even though scenario 4 has a higher turnaround time than 1 or 3, i is nowhere close to the number of cycles in scenario 2. Scenario 3 has some processors that function fasted than others, however it is important to note that the processors function in cycles/second while the turnaround time was calculated in cycles. This explains the discrepancy between the expected lower turnaround time and the actully calculated turnaround time. The trends in system turnaround time continue throughout the average process turnaround time and average process wait time. 
+
 
 ### Average Process Turnaround Time:
 * Scenario 1: 1,938,463,631 cycles
@@ -32,15 +34,16 @@ The following results occurred with a seed value of 13:
 * Scenario 3: 50
 * Scenario 4: 50
 
+Discussion: Because FIFO is nonpreemptive, the number of context switches is limited to the number of processes in the system. 
+
 ### Order of processes:
 * Scenario 1: 0-49 chronological
 * Scenario 2: 0-49 chronological
 * Scenario 3: 0-49 chronological
 * Scenario 4: 12, 6, 25, 48, 44, 29, 45, 16, 41, 21, 26, 17, 31, 18, 34, 40, 20, 46, 1, 42, 22, 10, 32, 35, 7, 39, 43, 0, 14, 19, 15, 37, 38, 9, 3, 13, 30, 27, 47, 36, 2, 28, 49, 23, 33, 5, 11, 8, 4, 24
 
+Discussion: The FIFO use in this program was chronological, thus in the scenarios where arrival time did not come into play, the processes that went in first were the first to come out. Because this simulator is process driven and not driven by an outside timer, it is difficult to calculate if, for example, process 2 completed before process 1 because it had a shorter runtime and was on a different processor. When arrival time is considered the processes finish in the order of their arrival times. 
 
-
-### Discussion of results: 
 
 
 ## SRT:
